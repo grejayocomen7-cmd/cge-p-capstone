@@ -1,0 +1,8 @@
+
+{
+  "resource_type": "aws_s3_bucket",
+  "resource_name": "evidence",
+  "encryption_enabled": true,
+  "versioning_enabled": true,
+  "public_access_block": true
+}
