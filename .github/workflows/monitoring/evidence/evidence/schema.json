@@ -1,0 +1,54 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CGE-P Compliance Evidence",
+  "type": "object",
+  "required": [
+    "project",
+    "schema_version",
+    "collected_at",
+    "source",
+    "controls"
+  ],
+  "properties": {
+    "project": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "collected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": "string"
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "control_id",
+          "description",
+          "status"
+        ],
+        "properties": {
+          "control_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "IMPLEMENTED",
+              "FAILED",
+              "UNKNOWN"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
